@@ -6,11 +6,11 @@
 
 The Quiz
 
-[Exiting](https://github.com/isaactsg/XuWismerPMP/wiki#exiting)
-
 The Notes
 
 The Quiz Review
+
+[Exiting](https://github.com/isaactsg/XuWismerPMP/wiki#exiting)
 
 # The Main Menu
 This menu is the window that is shown when the program is first opened.![](http://i.imgur.com/yzqvjjm.png)
@@ -22,7 +22,7 @@ The Options are:
 * Study the notes
 * Take the Quiz
 * Review the Quiz Questions
-* Exit the program
+* [Exit the program](https://github.com/isaactsg/XuWismerPMP/wiki#exiting)
 
 # Exiting
 To exit the program, simply close all the open windows, or click the exit button on the [main menu](https://github.com/isaactsg/XuWismerPMP/wiki/The-Main-Menu)
