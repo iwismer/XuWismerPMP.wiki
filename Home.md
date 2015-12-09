@@ -4,11 +4,11 @@
 
 [The Main Menu](https://github.com/isaactsg/XuWismerPMP/wiki#the-main-menu)
 
-The Quiz
+[The Quiz](https://github.com/isaactsg/XuWismerPMP/wiki#the-quiz)
 
-The Notes
+[The Notes](https://github.com/isaactsg/XuWismerPMP/wiki#the-notes)
 
-The Quiz Review
+[The Quiz Review]
 
 [Exiting](https://github.com/isaactsg/XuWismerPMP/wiki#exiting)
 
