@@ -25,6 +25,6 @@ The Options are:
 * [Exit the program](https://github.com/isaactsg/XuWismerPMP/wiki#exiting)
 
 # Exiting
-To exit the program, simply close all the open windows, or click the exit button on the [main menu](https://github.com/isaactsg/XuWismerPMP/wiki/The-Main-Menu)
+To exit the program, simply close all the open windows, or click the exit button on the [main menu](https://github.com/isaactsg/XuWismerPMP/wiki#the-main-menu)
 
 All quiz scores will be lost upon closing the program
