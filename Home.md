@@ -34,10 +34,17 @@ The divided into units to make studying easier. The notes can be studied one uni
 * Develpoment Process
 * Gantt Charts
 * UML
+
 To change the unit you are looking at, select the desired unit from the drop-down at the top of the window.
 
 # The Quiz
 ![](http://i.imgur.com/bV3T34X.png)
+
+This is a 10 question quiz taken from a large database of possible questions. The score and current question are displayed in the top right of the window.  
+An answer must be selected before you can move onto the next question.  
+The reset button simply puts you back at the beginning of the quiz, without changing the questions or reordering them.
+
+To review the questions go back to the [main menu](https://github.com/isaactsg/XuWismerPMP/wiki#the-main-menu), and click [Review The Questions!](https://github.com/isaactsg/XuWismerPMP/wiki#reviewing-the-quiz)
 
 # Reviewing the Quiz
 ![](http://i.imgur.com/Yq5tzBJ.png)
