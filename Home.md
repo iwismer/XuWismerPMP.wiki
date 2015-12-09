@@ -13,7 +13,7 @@
 [Exiting](https://github.com/isaactsg/XuWismerPMP/wiki#exiting)
 
 # The Main Menu
-This menu is the window that is shown when the program is first opened.![](http://i.imgur.com/yzqvjjm.png)
+This menu is the window that is shown when the program is first opened.![](http://i.imgur.com/OVL4c2P.png)
 
 It allows the user to access the functions of this program. Use the mouse to select an option.
 
@@ -25,7 +25,7 @@ The Options are:
 * [Exit the program](https://github.com/isaactsg/XuWismerPMP/wiki#exiting)
 
 # The Notes
-![](http://i.imgur.com/vBpi1VX.png)
+![](http://i.imgur.com/dNYR5zY.png)
 
 The divided into units to make studying easier. The notes can be studied one unit at a time. The units are as follows:
 
@@ -40,7 +40,7 @@ To change the unit you are looking at, select the desired unit from the drop-dow
 To go back to the [main menu](https://github.com/isaactsg/XuWismerPMP/wiki#the-main-menu) simply close the window.
 
 # The Quiz
-![](http://i.imgur.com/bV3T34X.png)
+![](http://i.imgur.com/QEuJXuf.png)
 
 This is a 10 question quiz taken from a large database of possible questions. The score and current question are displayed in the top right of the window.  
 An answer must be selected before you can move onto the next question.  
@@ -50,7 +50,7 @@ To review the questions go back to the [main menu](https://github.com/isaactsg/X
 To go back to the [main menu](https://github.com/isaactsg/XuWismerPMP/wiki#the-main-menu) simply close the window or press the menu button
 
 # Reviewing the Quiz
-![](http://i.imgur.com/Yq5tzBJ.png)
+![](http://i.imgur.com/JraJszX.png)
 
 This window shows the entire question database for the quiz. It shows all the questions in the following format:
 
