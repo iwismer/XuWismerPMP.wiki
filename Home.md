@@ -35,17 +35,14 @@ The Options are:
 
 This window shows the entire question database for the quiz. It shows all the questions in the following format:
 
-Question
+* Question
+* Option A
+* Option B
+* Option C
+* Option D
+* Correct answer
 
-Option A
-
-Option B
-
-Option C
-
-Option D
-
-Correct answer
+To go back to the [main menu](https://github.com/isaactsg/XuWismerPMP/wiki#the-main-menu) simply close the window.
 
 # Exiting
 To exit the program, simply close all the open windows, or click the exit button on the [main menu](https://github.com/isaactsg/XuWismerPMP/wiki#the-main-menu)
