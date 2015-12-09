@@ -6,6 +6,8 @@
 
 The Quiz
 
+[Exiting](https://github.com/isaactsg/XuWismerPMP/wiki#exiting)
+
 The Notes
 
 The Quiz Review
