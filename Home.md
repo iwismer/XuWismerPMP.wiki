@@ -24,6 +24,15 @@ The Options are:
 * Review the Quiz Questions
 * [Exit the program](https://github.com/isaactsg/XuWismerPMP/wiki#exiting)
 
+# The Notes
+![](http://i.imgur.com/vBpi1VX.png)
+
+# The Quiz
+![](http://i.imgur.com/bV3T34X.png)
+
+# Reviewing the Quiz
+![](http://i.imgur.com/Yq5tzBJ.png)
+
 # Exiting
 To exit the program, simply close all the open windows, or click the exit button on the [main menu](https://github.com/isaactsg/XuWismerPMP/wiki#the-main-menu)
 
