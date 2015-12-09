@@ -19,9 +19,9 @@ It allows the user to access the functions of this program. Use the mouse to sel
 
 The Options are:
 
-* Study the notes
-* Take the Quiz
-* Review the Quiz Questions
+* [Study the notes](https://github.com/isaactsg/XuWismerPMP/wiki#the-notes)
+* [Take the Quiz](https://github.com/isaactsg/XuWismerPMP/wiki#the-quiz)
+* [Review the Quiz Questions](https://github.com/isaactsg/XuWismerPMP/wiki#reviewing-the-quiz)
 * [Exit the program](https://github.com/isaactsg/XuWismerPMP/wiki#exiting)
 
 # The Notes
@@ -37,6 +37,8 @@ The divided into units to make studying easier. The notes can be studied one uni
 
 To change the unit you are looking at, select the desired unit from the drop-down at the top of the window.
 
+To go back to the [main menu](https://github.com/isaactsg/XuWismerPMP/wiki#the-main-menu) simply close the window.
+
 # The Quiz
 ![](http://i.imgur.com/bV3T34X.png)
 
@@ -45,6 +47,7 @@ An answer must be selected before you can move onto the next question.
 The reset button simply puts you back at the beginning of the quiz, without changing the questions or reordering them.
 
 To review the questions go back to the [main menu](https://github.com/isaactsg/XuWismerPMP/wiki#the-main-menu), and click [Review The Questions!](https://github.com/isaactsg/XuWismerPMP/wiki#reviewing-the-quiz)
+To go back to the [main menu](https://github.com/isaactsg/XuWismerPMP/wiki#the-main-menu) simply close the window or press the menu button
 
 # Reviewing the Quiz
 ![](http://i.imgur.com/Yq5tzBJ.png)
