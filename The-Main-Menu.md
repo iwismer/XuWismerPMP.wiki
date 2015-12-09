@@ -7,3 +7,4 @@ The Options are:
 * Study the notes
 * Take the Quiz
 * Review the Quiz Questions
+* Exit the program
