@@ -33,6 +33,20 @@ The Options are:
 # Reviewing the Quiz
 ![](http://i.imgur.com/Yq5tzBJ.png)
 
+This window shows the entire question database for the quiz. It shows all the questions in the following format:
+
+Question
+
+Option A
+
+Option B
+
+Option C
+
+Option D
+
+Correct answer
+
 # Exiting
 To exit the program, simply close all the open windows, or click the exit button on the [main menu](https://github.com/isaactsg/XuWismerPMP/wiki#the-main-menu)
 
