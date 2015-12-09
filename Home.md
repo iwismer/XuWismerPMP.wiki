@@ -27,6 +27,15 @@ The Options are:
 # The Notes
 ![](http://i.imgur.com/vBpi1VX.png)
 
+The divided into units to make studying easier. The notes can be studied one unit at a time. The units are as follows:
+
+* The System
+* Measuring Success
+* Develpoment Process
+* Gantt Charts
+* UML
+To change the unit you are looking at, select the desired unit from the drop-down at the top of the window.
+
 # The Quiz
 ![](http://i.imgur.com/bV3T34X.png)
 
@@ -35,12 +44,12 @@ The Options are:
 
 This window shows the entire question database for the quiz. It shows all the questions in the following format:
 
-* Question
-* Option A
-* Option B
-* Option C
-* Option D
-* Correct answer
+Question  
+Option A  
+Option B  
+Option C  
+Option D  
+Correct answer
 
 To go back to the [main menu](https://github.com/isaactsg/XuWismerPMP/wiki#the-main-menu) simply close the window.
 
