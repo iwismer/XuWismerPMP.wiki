@@ -2,7 +2,7 @@
 
 ## Table of Contents:
 
-The Main Menu
+[The Main Menu](https://github.com/isaactsg/XuWismerPMP/wiki/The-Main-Menu)
 
 The Quiz
 
